@@ -1,6 +1,6 @@
-# Scam Shield: Digital Survival — Phase 1 beta
+# Scam Shield: Digital Survival — Phase 2 beta
 
-A Beyond Games fictional educational adventure for adult learners. Seven days, 18 reviewed scenario tasks (10 risky and 8 legitimate), simulated phone and wallet, evidence and independent verification, consequence and recovery mechanics, learning journal, local browser saves, English and Bahasa Melayu.
+A Beyond Games fictional educational adventure for adult learners. Thirty days, 64 encounters per run drawn from a 72-scenario bilingual bank, simulated phone, wallet, marketplace, career, investments and social apps. Seven guided days then neutral decisions and source-selection investigation. Replay variations on eight days, five chapters, weekly fictional allowance, consequence and recovery mechanics, per-app learning journal and local browser saves. Existing Phase 1 progress migrates automatically; completed seven-day runs can continue at Day 8. All amounts and events are fictional.
 
 All activity, funds and accounts are fictional. No passwords, account information or real transfers are requested; the simulated decisions do not contact any real services. The game is practice, not a fraud-identification service or professional certification. Official help resources are separated into the real-world help panel.
 
@@ -8,7 +8,7 @@ All activity, funds and accounts are fictional. No passwords, account informatio
 Serve the repository root as a static site over HTTP(S). No build, network dependencies, backend or Firebase configuration is required. GitHub Pages hosts the same root.
 
 ## Validate
-`npm test` (Node 24) — tests scenario integrity, permutations, all decision paths, seven-day progression, recovery, local-save validation and insufficient funds.
+`npm test` (Node 24) — tests scenario integrity, permutations, all decision paths, 30-day progression and Phase 1 save migration, recovery, local-save validation and insufficient funds.
 
 ## Education references
 - https://www.bnm.gov.my/financial-consumers/scams-and-fraud/
