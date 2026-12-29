@@ -16,3 +16,5 @@ Serve the repository root as a static site over HTTP(S). No build or backend is 
 - https://semakmule.rmp.gov.my/
 - https://www.sc.com.my/investment-checker
 - https://www.cybersecurity.my/portal-main/services/cyber999-overview
+
+Feedback and suggestions: private Google-authenticated submissions in the existing Firebase project; no game progress or email is submitted. Guest gameplay remains unchanged. Feedback writes use a paired batch with a 10-minute per-account/per-game cooldown. Owner reviews submissions in Firestore gameFeedback. The cloud status distinguishes the active save mode, Google authentication and actual sync result.
