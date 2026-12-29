@@ -1,0 +1,5 @@
+{
+  "id":"./","name":"Scam Shield: Digital Survival","short_name":"Scam Shield","description":"A fictional digital safety adventure and weekly training missions.","lang":"en","start_url":"./","scope":"./","display":"standalone","background_color":"#0c1322","theme_color":"#10192b",
+  "icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"./icon-maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}],
+  "shortcuts":[{"name":"Mission Centre","short_name":"Missions","url":"./challenges.html","icons":[{"src":"./icon-192.png","sizes":"192x192"}]}]
+}
