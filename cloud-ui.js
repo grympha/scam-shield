@@ -32,7 +32,7 @@ async function guard(fn){if(busy)return;busy=true;view();try{await fn()}catch(e)
 async function refresh(){known=false;remote=null;user=api.user();const id=user?.uid;view();if(id){const r=await api.metadata(id);if(api.user()?.uid!==id)throw Error('ACCOUNT_CHANGED');remote=r;known=true}}
 function requireKnown(){if(!known)throw Error('CLOUD_UNKNOWN')}
 function play(id){const local=slot(id);try{local.setItem('scam-shield-lang-v1',ms?'ms':'en')}catch{}selectProfile(id);location.href='./'}
-async function makeBackup(storage){const b=await pack(storage),url=URL.createObjectURL(new Blob([b.text],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='scam-shield-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status('Sandaran dimuat turun.','Backup downloaded.')}
+async function makeBackup(storage){const b=await pack(storage),url=URL.createObjectURL(new Blob([b.text],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='scam-shield-backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);status('Muat turun sandaran dimulakan. Semak folder muat turun pelayar.','Backup download started. Check your browser’s downloads folder.')}
 function chooseRestore(id){restoreTarget=id;$('backup-file').value='';$('backup-file').click()}
 $('language').onclick=()=>{ms=!ms;try{sessionStorage.setItem('scam-shield-cloud-lang',ms?'ms':'en')}catch{}view()};
 $('guest').onclick=()=>play(null);

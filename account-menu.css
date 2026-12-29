@@ -22,3 +22,11 @@
 .account-menu #beyond-cloud-controls [hidden]{display:none!important}
 @media(max-width:760px){.account-label,.account-chevron{display:none}.account-toggle{padding:8px;gap:0}.top-controls{gap:5px}}
 @media(max-width:390px){.top{padding:9px 8px;gap:5px}.brand{gap:5px}.brand img{width:28px;height:28px}.brand b{font-size:.82rem}.brand small{font-size:.43rem;letter-spacing:.035em}.top-controls{gap:4px}.top-controls button,.top-controls .top-game{padding:8px 7px;min-width:36px;font-size:.73rem}.account-toggle{min-width:44px;padding:7px}.account-menu #beyond-cloud-controls .beyond-status-sync{min-height:42px}}
+
+/* Match keyboard and touch targets in the compact account menu. */
+.account-toggle{border-color:var(--control-line)}
+.account-menu #beyond-cloud-controls .beyond-status-link,.account-menu #beyond-cloud-controls .beyond-status-sync{min-height:44px;border-color:var(--control-line)}
+.account-menu[open] .account-toggle{border-color:var(--cyan)}
+
+.top-controls #lang{min-width:44px;min-height:44px}
+@media(max-width:350px){.top-controls{gap:3px}.top{padding-inline:7px}}
