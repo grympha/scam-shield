@@ -18,3 +18,7 @@ Serve the repository root as a static site over HTTP(S). No build or backend is 
 - https://www.cybersecurity.my/portal-main/services/cyber999-overview
 
 Feedback and suggestions: private Google-authenticated submissions in the existing Firebase project; no game progress or email is submitted. Guest gameplay remains unchanged. Feedback writes use a paired batch with a 10-minute per-account/per-game cooldown. Owner reviews submissions in Firestore gameFeedback. The cloud status distinguishes the active save mode, Google authentication and actual sync result.
+
+
+### Optional usage analytics
+The public game/portal entry pages offer adult opt-in Google Analytics, disabled by default. Declining does not affect gameplay or cloud saves. Privacy & analytics preferences are shared on the same website; they can be changed at any time. Game events contain a fixed game identifier and event name only, plus sanitized page/referral metadata. No player identity, scores, answers, company/band names or saved game content are intentionally sent. No ads or Google Signals. Guest analytics counts are browser-based estimates, not exact people; offline and opted-out visits are not recorded. Cloud, feedback and recovery pages do not load the tag.

@@ -36,12 +36,12 @@ document.querySelector('#lang').onclick=()=>{lang=lang==='en'?'ms':'en';save();r
 R.addEventListener('click',ev=>{const b=ev.target.closest('button[data-action]');if(!b||b.disabled)return;const a=b.dataset.action;
  if(a==='hub'){view='hub';pick=false;error=false}
  else if(a==='resume'){view=p.active?.finished?'results':'play'}
- else if(a==='start'){if(p.active&&!p.active.finished){if(p.active.id===b.dataset.id&&(p.active.id!=='weekly'||p.active.week===weekKey())){view='play';render();focusRendered(R,'h1');return}if(!confirm(L('Replace the unfinished practice mission? Your main campaign and best scores are kept.','Gantikan misi latihan belum selesai? Kempen utama dan skor terbaik dikekalkan.')))return}if(!startMission(p,b.dataset.id))return;view='play';pick=false;error=false;save()}
+ else if(a==='start'){if(p.active&&!p.active.finished){if(p.active.id===b.dataset.id&&(p.active.id!=='weekly'||p.active.week===weekKey())){view='play';render();focusRendered(R,'h1');return}if(!confirm(L('Replace the unfinished practice mission? Your main campaign and best scores are kept.','Gantikan misi latihan belum selesai? Kempen utama dan skor terbaik dikekalkan.')))return}if(!startMission(p,b.dataset.id))return;globalThis.BeyondAnalytics?.track('game_start');view='play';pick=false;error=false;save()}
  else if(a==='inspect'){inspectCase(p);save()}
  else if(a==='verify'){pick=true;error=false}
  else if(a==='source'){if(verifyCase(p,b.dataset.source)){pick=false;error=false;save()}else error=true}
- else if(a==='decide'){if(decideCase(p,b.dataset.choice)){pick=false;error=false;save()}}
- else if(a==='next'){if(nextCase(p)){pick=false;error=false;view=p.active.finished?'results':'play';save()}}
+ else if(a==='decide'){if(decideCase(p,b.dataset.choice)){globalThis.BeyondAnalytics?.track('game_play');pick=false;error=false;save()}}
+ else if(a==='next'){if(nextCase(p)){globalThis.BeyondAnalytics?.track('game_play');if(p.active.finished)globalThis.BeyondAnalytics?.track('game_complete');pick=false;error=false;view=p.active.finished?'results':'play';save()}}
  render();
  if(['hub','start','resume','next'].includes(a))focusRendered(R,'h1');
  else if(a==='inspect')focusRendered(R,'.details-opened');
